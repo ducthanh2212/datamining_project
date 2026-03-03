@@ -1,0 +1,14 @@
+﻿support,itemsets
+0.8,Hành tây
+0.6,Sữa
+0.6,Sữa chua
+0.8,Trứng
+1.0,Đậu kídney
+0.6,"Hành tây, Sữa chua"
+0.6,"Hành tây, Trứng"
+0.8,"Hành tây, Đậu kídney"
+0.6,"Sữa, Đậu kídney"
+0.6,"Sữa chua, Đậu kídney"
+0.8,"Trứng, Đậu kídney"
+0.6,"Hành tây, Sữa chua, Đậu kídney"
+0.6,"Hành tây, Đậu kídney, Trứng"
